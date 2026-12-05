@@ -1,4 +1,4 @@
-tooped = "9265855579:AAHGIqp3M_XFEwBm2F_GPT1vu0N3PuEQqg0"
+from oushi import tooped
 from aiogram.fsm.context import FSMContext
 from aiogram import Bot, Dispatcher, F
 from aiogram.client.default import DefaultBotProperties
